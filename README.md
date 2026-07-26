@@ -24,6 +24,15 @@ The implementation includes data cleaning, TF-IDF feature extraction, XGBoost, a
 
 ---
 
+---
+## Dataset
+
+- **train.xlsx** – [Download](https://drive.google.com/file/d/1xVnHCG0rlxe7cBQ7B36SKdjzBxnU60_W/view?usp=drive_link)
+- **train_cleaned.xlsx** – [Download](https://drive.google.com/file/d/1re_Y5EoUVY_moFuimMQMY9AJwsVJfy24/view?usp=drive_link)
+
+> **Note:** Download both files and place them in the project directory before running `main.ipynb`.
+
+---
 
 ## Methodology
 
